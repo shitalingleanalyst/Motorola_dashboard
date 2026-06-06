@@ -131,3 +131,6 @@ Customer Experience Improvement: Monitor customer ratings and take corrective ac
 Payment Strategy Enhancement: Analyze preferred payment methods to improve customer convenience.<br>
 Market Expansion: Discover regions with strong sales potential for future growth.<br>
 Operational Efficiency: Leverage daily and monthly sales trends for resource allocation and forecasting.<br>
+
+6. Screenshots / Demos
+   
