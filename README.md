@@ -133,4 +133,5 @@ Market Expansion: Discover regions with strong sales potential for future growth
 Operational Efficiency: Leverage daily and monthly sales trends for resource allocation and forecasting.<br>
 
 6. Screenshots / Demos
+   ![Motorola Sales Dashboard](https://github.com/shitalingleanalyst/Motorola_dashboard/blob/main/Screenshot%202026-06-05%20212845.png)
    
